@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Cal-AI Audio</title>
+<link>https://hub.jasonruis.com/cal-ai-audio-b70c0958/</link>
+<atom:link href="https://hub.jasonruis.com/cal-ai-audio-b70c0958/rss.xml" rel="self" type="application/rss+xml"/>
+<description>Sermons, letters, and essays made into audio by Jason's Cal-AI agents. A personal listening feed.</description>
+<language>en-us</language>
+<itunes:author>Cal-AI</itunes:author>
+<itunes:image href="https://hub.jasonruis.com/cal-ai-audio-b70c0958/cover.jpg"/>
+<itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<itunes:block>Yes</itunes:block>
+<item>
+<title>The Preciousness of Time, and the Importance of Redeeming It</title>
+<description>Jonathan Edwards, December 1734, on Ephesians 5:16. The full sermon from The Works of Jonathan Edwards, Vol. 2 (text from CCEL), read by an AI voice.</description>
+<itunes:author>Jonathan Edwards</itunes:author>
+<enclosure url="https://hub.jasonruis.com/cal-ai-audio-b70c0958/preciousness-of-time-sermon.mp3" length="14736747" type="audio/mpeg"/>
+<guid isPermaLink="false">cal-ai-audio-preciousness-of-time-sermon</guid>
+<pubDate>Fri, 25 Dec 2026 15:12:13 +0000</pubDate>
+<itunes:duration>1842</itunes:duration>
+</item>
+</channel>
+</rss>

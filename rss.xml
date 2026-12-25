@@ -13,6 +13,15 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>The Preciousness of Time: A Letter to Jason</title>
+<description>Jonathan Edwards's 1734 sermon on Ephesians 5:16, rewritten by Bucer as a letter. Quotations are from Edwards; the rest is adaptation. Read by an AI voice.</description>
+<itunes:author>Bucer, after Jonathan Edwards</itunes:author>
+<enclosure url="https://hub.jasonruis.com/cal-ai-audio-b70c0958/preciousness-of-time-letter.mp3" length="6290277" type="audio/mpeg"/>
+<guid isPermaLink="false">cal-ai-audio-preciousness-of-time-letter</guid>
+<pubDate>Fri, 25 Dec 2026 15:13:41 +0000</pubDate>
+<itunes:duration>786</itunes:duration>
+</item>
+<item>
 <title>The Preciousness of Time, and the Importance of Redeeming It</title>
 <description>Jonathan Edwards, December 1734, on Ephesians 5:16. The full sermon from The Works of Jonathan Edwards, Vol. 2 (text from CCEL), read by an AI voice.</description>
 <itunes:author>Jonathan Edwards</itunes:author>

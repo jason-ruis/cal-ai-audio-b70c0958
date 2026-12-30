@@ -38,7 +38,9 @@
     "bytes": 31689883,
     "seconds": 3909,
     "date": "2026-12-30T16:55:12+00:00",
-    "image": "winslow-personal-declension.jpg"
+    "image": "winslow-personal-declension.jpg",
+    "transcript": "winslow-personal-declension-ch01.txt",
+    "transcript_vtt": "winslow-personal-declension-ch01.vtt"
   },
   {
     "slug": "winslow-personal-declension-ch01-kokoro",
@@ -49,7 +51,9 @@
     "bytes": 34829689,
     "seconds": 4301,
     "date": "2026-12-30T18:31:47+00:00",
-    "image": "winslow-personal-declension.jpg"
+    "image": "winslow-personal-declension.jpg",
+    "transcript": "winslow-personal-declension-ch01-kokoro.txt",
+    "transcript_vtt": "winslow-personal-declension-ch01-kokoro.vtt"
   },
   {
     "slug": "winslow-personal-declension-ch02",
@@ -60,7 +64,9 @@
     "bytes": 25474029,
     "seconds": 3184,
     "date": "2026-12-30T21:20:44+00:00",
-    "image": "winslow-personal-declension.jpg"
+    "image": "winslow-personal-declension.jpg",
+    "transcript": "winslow-personal-declension-ch02.txt",
+    "transcript_vtt": "winslow-personal-declension-ch02.vtt"
   },
   {
     "slug": "winslow-personal-declension-ch03",
@@ -71,6 +77,8 @@
     "bytes": 28133997,
     "seconds": 3517,
     "date": "2026-12-30T22:36:50+00:00",
-    "image": "winslow-personal-declension.jpg"
+    "image": "winslow-personal-declension.jpg",
+    "transcript": "winslow-personal-declension-ch03.txt",
+    "transcript_vtt": "winslow-personal-declension-ch03.vtt"
   }
 ]

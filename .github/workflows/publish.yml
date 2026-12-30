@@ -1,0 +1,40 @@
+# Publishes the feed to GitHub Pages from Jason's Mac mini, because GitHub's own
+# runners stopped picking up the Pages build on 2026-12-30.
+# Runs only on pushes to main or a manual start. Never add a pull_request trigger:
+# this repo is public and the job runs on a home machine.
+name: Publish feed
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: cal-ai-audio-pages
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Package site
+        run: |
+          rm -f "$RUNNER_TEMP/artifact.tar"
+          COPYFILE_DISABLE=1 tar --format ustar --exclude ./.git --exclude ./.github -cf "$RUNNER_TEMP/artifact.tar" -C "$GITHUB_WORKSPACE" .
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

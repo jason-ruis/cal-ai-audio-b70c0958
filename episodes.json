@@ -37,7 +37,8 @@
     "file": "winslow-personal-declension-ch01.mp3",
     "bytes": 31270125,
     "seconds": 3909,
-    "date": "2026-12-30T16:55:12+00:00"
+    "date": "2026-12-30T16:55:12+00:00",
+    "image": "winslow-personal-declension.jpg"
   },
   {
     "slug": "winslow-personal-declension-ch01-kokoro",
@@ -47,6 +48,7 @@
     "file": "winslow-personal-declension-ch01-kokoro.mp3",
     "bytes": 34409901,
     "seconds": 4301,
-    "date": "2026-12-30T18:31:47+00:00"
+    "date": "2026-12-30T18:31:47+00:00",
+    "image": "winslow-personal-declension.jpg"
   }
 ]

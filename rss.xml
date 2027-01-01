@@ -13,6 +13,18 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Diagnosing the Silent Decay of Faith — Winslow Chapter 2 (NotebookLM Deep Dive)</title>
+<description>A long NotebookLM deep-dive discussion of Chapter 2, "Declension in Love," of Octavius Winslow's Personal Declension and Revival of Religion in the Soul. Generated Jan 1, 2027 from the chapter text.</description>
+<itunes:author>Octavius Winslow</itunes:author>
+<enclosure url="https://hub.jasonruis.com/cal-ai-audio-b70c0958/winslow-ch02-notebooklm-deep-dive.mp3" length="34181374" type="audio/mpeg"/>
+<guid isPermaLink="false">cal-ai-audio-winslow-ch02-notebooklm-deep-dive</guid>
+<pubDate>Fri, 01 Jan 2027 22:21:12 +0000</pubDate>
+<itunes:duration>2848</itunes:duration>
+<itunes:image href="https://hub.jasonruis.com/cal-ai-audio-b70c0958/winslow-personal-declension.jpg"/>
+<podcast:transcript url="https://hub.jasonruis.com/cal-ai-audio-b70c0958/winslow-ch02-notebooklm-deep-dive.vtt" type="text/vtt"/>
+<podcast:transcript url="https://hub.jasonruis.com/cal-ai-audio-b70c0958/winslow-ch02-notebooklm-deep-dive.txt" type="text/plain"/>
+</item>
+<item>
 <title>Why Spiritual Decay Goes Unnoticed — Winslow Chapter 1 (NotebookLM Deep Dive)</title>
 <description>A long NotebookLM deep-dive discussion of Chapter 1, "Incipient Declension," of Octavius Winslow's Personal Declension and Revival of Religion in the Soul. Generated Jan 1, 2027 from the chapter text.</description>
 <itunes:author>Octavius Winslow</itunes:author>
